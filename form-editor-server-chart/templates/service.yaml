@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: form-editor-server
+spec:
+  selector:
+    app: form-editor-server
+  ports:
+    - port: 3000
+      targetPort: 3000
